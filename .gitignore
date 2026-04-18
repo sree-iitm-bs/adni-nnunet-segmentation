@@ -1,0 +1,80 @@
+# ============================================================
+# CRITICAL: never commit ADNI data
+# ADNI Data Use Agreement forbids redistribution.
+# ============================================================
+data/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+predictions/
+*.nii
+*.nii.gz
+*.dcm
+*.mgz
+ADNIMERGE*.csv
+manifest*.csv
+volumes.csv
+MNI152*.nii.gz
+*_label.nii.gz
+
+# Trained model checkpoints (too large for GitHub anyway)
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# Generated figures and tables (regenerate from code)
+analysis/figures/
+*.png
+*.jpg
+*.pdf
+!docs/**/*.png   # but keep doc figures
+!docs/**/*.jpg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+adni_env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Kaggle / Colab
+kaggle.json
+.kaggle/

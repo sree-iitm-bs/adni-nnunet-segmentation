@@ -1,0 +1,30 @@
+# Core deep learning
+torch>=2.1
+torchvision
+nnunetv2>=2.5
+
+# Medical imaging
+nibabel>=5.1
+SimpleITK>=2.3
+antspyx>=0.4
+dcm2niix
+
+# Data + analysis
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+pingouin
+
+# Visualisation
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+pyyaml
+click
+
+# Pseudo-labels (optional — fall back to ANTs mask if unavailable)
+# git+https://github.com/BBillot/SynthSeg.git

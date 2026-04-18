@@ -1,0 +1,41 @@
+# ROI label definitions used by adni_nnunet.
+# Maps SynthSeg / FreeSurfer label IDs to our contiguous IDs (0 = background).
+
+# Final label set (what nnU-Net sees and predicts)
+labels:
+  background:    0
+  L_hippocampus: 1
+  R_hippocampus: 2
+  L_amygdala:    3
+  R_amygdala:    4
+  L_lat_vent:    5
+  R_lat_vent:    6
+  L_thalamus:    7
+  R_thalamus:    8
+  L_cortex:      9
+  R_cortex:      10
+
+# SynthSeg / FreeSurfer aseg ID -> our contiguous ID
+synthseg_to_ours:
+  17: 1   # L hippocampus
+  53: 2   # R hippocampus
+  18: 3   # L amygdala
+  54: 4   # R amygdala
+  4:  5   # L lateral ventricle
+  43: 6   # R lateral ventricle
+  10: 7   # L thalamus
+  49: 8   # R thalamus
+  3:  9   # L cerebral cortex
+  42: 10  # R cerebral cortex
+
+# Diagnostic groups (display order in plots)
+groups:
+  - CN
+  - MCI
+  - AD
+
+# Plot palette (colour-blind friendly)
+palette:
+  CN:  "#4C9F70"
+  MCI: "#F4A261"
+  AD:  "#E76F51"

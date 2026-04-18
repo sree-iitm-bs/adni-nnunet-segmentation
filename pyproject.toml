@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adni-nnunet"
+version = "0.1.0"
+description = "3D brain segmentation of ADNI MRI using nnU-Net v2 with AD/MCI/CN volumetric comparison."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Senthilkumar" }]
+keywords = ["adni", "nnunet", "alzheimer", "segmentation", "mri"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "nnunetv2>=2.5",
+    "nibabel>=5.1",
+    "SimpleITK>=2.3",
+    "antspyx>=0.4",
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "statsmodels",
+    "matplotlib",
+    "seaborn",
+    "tqdm",
+    "pyyaml",
+    "click",
+]
+
+[project.scripts]
+# `pip install -e .` makes this CLI available system-wide
+adni-nnunet = "adni_nnunet.cli:cli"
+
+[project.urls]
+Homepage = "https://github.com/your-username/adni-nnunet-segmentation"
+Issues   = "https://github.com/your-username/adni-nnunet-segmentation/issues"
+
+[tool.setuptools.packages.find]
+include = ["adni_nnunet*"]
